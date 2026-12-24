@@ -1,8 +1,8 @@
 {
- "version": "1.0.1",
- "sha256": "cb48e3d2e08b5d679a0219a66df13edf7cd9630e47770570cba62493d292b513",
- "sig": "9mnEpxNhM/ymBsoUCY+Y+V6mcQPr4UZDW8hSyJHB0vxI2UCIPrdH7a0wM1Tw3PTjomClizN1AsDDBtoVT0wlCg==",
- "notes": "O Monstros e Mitos chegou à loja.",
+ "version": "1.0.2",
+ "sha256": "5cb3a2353ce6931d93a4e1b2378634ad75ef309d505650c6fc3459fe9dda1917",
+ "sig": "Z4S1PssZWWcQf1ykE4wwc6Xo33/giHN/FyoT4328a5RGiPEsy9EwbQ1kDZc/U+b8nw73qSizBJ3ZwiVVGufJCQ==",
+ "notes": "O aquário tem um modo jogo e passa a atualizar-se sozinho.",
  "minShell": "1.0.0",
- "size": 3448483
+ "size": 3736791
 }
