@@ -1,8 +1,8 @@
 {
- "version": "1.0.3",
- "sha256": "f1b48ad17a533fd7f8dc7dfdc485f614c725d6f392723c9554efd547c88e31c4",
- "sig": "w8GfSdhirNSj7m7hbixsNeznFaRw6qGzr5Or9ug10eBJGBpcNG0dXDjLlLrovXQzTNYg/PCz/J1IHLycRhwgCA==",
- "notes": "O Recruta 13 chegou à loja.",
+ "version": "1.0.4",
+ "sha256": "8667eecee692dcdcc41f948cdb976c2c98b5ffad2170dfc53135c9f2f023aac3",
+ "sig": "JlFUwa60nR4fIgj0MzepYVuURRHZmbks9q6rw/XKx+NoHNZYGhlAFYwWw820Raij1BENKNmloThuIsUEFRvBDA==",
+ "notes": "Imagens novas do Recruta 13 na loja.",
  "minShell": "1.0.0",
- "size": 4742510
+ "size": 4784851
 }
