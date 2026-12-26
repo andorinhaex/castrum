@@ -1,8 +1,8 @@
 {
- "version": "1.0.2",
- "sha256": "5cb3a2353ce6931d93a4e1b2378634ad75ef309d505650c6fc3459fe9dda1917",
- "sig": "Z4S1PssZWWcQf1ykE4wwc6Xo33/giHN/FyoT4328a5RGiPEsy9EwbQ1kDZc/U+b8nw73qSizBJ3ZwiVVGufJCQ==",
- "notes": "O aquário tem um modo jogo e passa a atualizar-se sozinho.",
+ "version": "1.0.3",
+ "sha256": "f1b48ad17a533fd7f8dc7dfdc485f614c725d6f392723c9554efd547c88e31c4",
+ "sig": "w8GfSdhirNSj7m7hbixsNeznFaRw6qGzr5Or9ug10eBJGBpcNG0dXDjLlLrovXQzTNYg/PCz/J1IHLycRhwgCA==",
+ "notes": "O Recruta 13 chegou à loja.",
  "minShell": "1.0.0",
- "size": 3736791
+ "size": 4742510
 }
