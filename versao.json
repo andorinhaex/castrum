@@ -1,8 +1,8 @@
 {
- "version": "1.0.5",
- "sha256": "9d2e4f5672987949098e16c7e315ef4b8c1beb793e07dcdff5589a8f40c1d6d6",
- "sig": "unRT1oIp3DoVgsZYeLWOzKPRHxByjxRrFu42u4gNzy1l+JVddNOkeWoRzQym/Ov1kx5/mDDANqyWwRO3B2+LBw==",
- "notes": "Imagem nova do Recruta 13 na loja.",
- "minShell": "1.0.0",
- "size": 4786819
+ "version": "1.2.0",
+ "sha256": "fbd803f21b2dffdd74d590736186095d3e9b162ea4dcf71e71f0759f564317fb",
+ "sig": "f+lc2pU+Tt7YtTu/43pDocbqzsjkI6pN+YVSbZoNxeHpgGEbtMyl8ddmqSYmRuIWR/Lbvzkj0ZU+VxsIfRaNDA==",
+ "notes": "Conquistas novas e números da carreira do Brama, e microfone para o rádio. Precisa do instalador 1.2.0.",
+ "minShell": "1.2.0",
+ "size": 4789339
 }
