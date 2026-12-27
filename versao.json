@@ -1,8 +1,8 @@
 {
- "version": "1.2.0",
- "sha256": "fbd803f21b2dffdd74d590736186095d3e9b162ea4dcf71e71f0759f564317fb",
- "sig": "f+lc2pU+Tt7YtTu/43pDocbqzsjkI6pN+YVSbZoNxeHpgGEbtMyl8ddmqSYmRuIWR/Lbvzkj0ZU+VxsIfRaNDA==",
- "notes": "Conquistas novas e números da carreira do Brama, e microfone para o rádio. Precisa do instalador 1.2.0.",
+ "version": "1.2.1",
+ "sha256": "3f32b3a727d1a02d9d0c5997c64ae7391088e297cb4ad6560b87f8bce3aca826",
+ "sig": "HSBzFbjBeo3NZRlrS+SI/EEJpz+ILvpGKY82SXUSY3gmvwOS32diEL0pweTaR0ghhUfF2Gjkml4ugkb6+f7wDw==",
+ "notes": "Correções nas conquistas e nos números do Brama.",
  "minShell": "1.2.0",
- "size": 4789339
+ "size": 4789328
 }
