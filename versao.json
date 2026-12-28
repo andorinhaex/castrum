@@ -1,8 +1,8 @@
 {
- "version": "1.3.1",
- "sha256": "2858b7c5372599adea5c0035cf88445b615a99ded0f47b7f41a5677e0c1ba4ed",
- "sig": "80sRFCSt/vzibCvZ36DvIbC4X3TWlj1GLHa6E4tGX5MjSH/Ljke3hVHJX/7TMdS87LNCvDiZehXe+qqibpjWBA==",
- "notes": "O Brama ganha o mapa do Alentejo e a conquista Três terras.",
- "minShell": "1.2.0",
- "size": 6388207
+ "version": "2.0.0",
+ "sha256": "6eb0f15ce31a3008b5db415f69f31b16c6be1c2d3844a362dfd74e9189d2e4c9",
+ "sig": "H0ebrqB1se9/KBZuPZR2lMEC9YpNGyAAWhR4YKjs5Vvix/iCqjJDrofRa8b3XE+wg6X0icXSlp9u4yAmw7qrDw==",
+ "notes": "Castrum 2.0: cara nova, perfil, cartas, amigos na rede, sobreposição com Shift+Tab, capturas com F12, cópias de segurança e ecrã grande. Precisa do instalador 2.0.0.",
+ "minShell": "2.0.0",
+ "size": 6435628
 }
